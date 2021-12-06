@@ -1,4 +1,4 @@
-## 공통 Response 형태
+## ✔️공통 Response 형태
 ```text
 {
   "status": {Status Code},
@@ -7,7 +7,7 @@
 }
 ```
 
-## 1. 사용자 회원 가입 POST /users/signup
+## ✔️사용자 회원 가입 POST /users/signup
 Request Body로 들어온 id와 password로 회원가입을 합니다. 요청이 성공적으로 서버에 전달되면 200 OK를 반환합니다. 요청 처리 중 발생한 오류는 위의 공통 Response 형태에 따라 응답의 status, message, response에 상세히 나타납니다.
 
 ### REQUEST BODY
@@ -38,7 +38,7 @@ Request Body로 들어온 id와 password로 로그인을 합니다. 요청이 �
 | 404 | User not found with name : {id} | null |
 | 400 | 잘못된 비밀번호 입니다. | null |
 
-## 3. 사용자 소유 타이어 정보 저장 POST /tires
+## ✔️사용자 소유 타이어 정보 저장 POST /tires
 인증된 사용자만 호출이 가능합니다. Request Body로 들어온 id와 trimId으로 사용자 조회 & 자동차 정보 조회를 합니다. 요청이 성공적으로 서버에 전달되면 200 OK를 반환합니다. 요청 처리 중 발생한 오류는 위의 공통 Response 형태에 따라 응답의 status, message, response에 상세히 나타납니다.
 
 ### HEADERS
@@ -62,7 +62,7 @@ Request Body로 들어온 id와 password로 로그인을 합니다. 요청이 �
 | 400 | 해당 타이어 정보를 조회할 수 없습니다. | null |자동차 정보 조회 외부 API 응답 상태코드가 200이지만, 응답의 spec → driving → frontTire/rearTire 에서 타이어 정보를 찾을 수 없음 |
 | 401 | Header에 유효한 Token이 없는 경우 |  | |
 
-## 4. 사용자 소유 타이어 정보 조회 GET /users/{userName}/tires
+## ✔️사용자 소유 타이어 정보 조회 GET /users/{userName}/tires
 인증된 사용자만 호출이 가능합니다. 주어진 사용자 ID(userName)로 해당 사용자가 소유한 타이어 정보를 조회합니다. 요청이 성공적으로 서버에 전달되면 200 OK를 반환합니다. 요청 처리 중 발생한 오류는 위의 공통 Response 형태에 따라 응답의 status, message, response에 상세히 나타납니다.
 
 ### REQUEST PARAMETERS
