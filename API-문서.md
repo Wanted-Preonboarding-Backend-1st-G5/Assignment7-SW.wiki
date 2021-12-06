@@ -1,4 +1,4 @@
-## ✔️공통 Response 형태
+## ✔️ 공통 Response 형태
 ```text
 {
   "status": {Status Code},
@@ -7,7 +7,7 @@
 }
 ```
 
-## ✔️사용자 회원 가입 POST /users/signup
+## ✔️ 사용자 회원 가입 POST /users/signup
 Request Body로 들어온 id와 password로 회원가입을 합니다. 요청이 성공적으로 서버에 전달되면 200 OK를 반환합니다. 요청 처리 중 발생한 오류는 위의 공통 Response 형태에 따라 응답의 status, message, response에 상세히 나타납니다.
 
 ### REQUEST BODY
@@ -22,7 +22,7 @@ Request Body로 들어온 id와 password로 회원가입을 합니다. 요청이
 | 200 OK | 유저 회원 가입 성공 | null |
 | 400 | 중복된 ID 입니다 | null |
 
-## 2. 사용자 로그인 POST /users/login
+## ✔️ 사용자 로그인 POST /users/login
 Request Body로 들어온 id와 password로 로그인을 합니다. 요청이 성공적으로 서버에 전달되면 200 OK를 반환합니다. 요청 처리 중 발생한 오류는 위의 공통 Response 형태에 따라 응답의 status, message, response에 상세히 나타납니다.
 
 ### REQUEST BODY
@@ -38,7 +38,7 @@ Request Body로 들어온 id와 password로 로그인을 합니다. 요청이 �
 | 404 | User not found with name : {id} | null |
 | 400 | 잘못된 비밀번호 입니다. | null |
 
-## ✔️사용자 소유 타이어 정보 저장 POST /tires
+## ✔️ 사용자 소유 타이어 정보 저장 POST /tires
 인증된 사용자만 호출이 가능합니다. Request Body로 들어온 id와 trimId으로 사용자 조회 & 자동차 정보 조회를 합니다. 요청이 성공적으로 서버에 전달되면 200 OK를 반환합니다. 요청 처리 중 발생한 오류는 위의 공통 Response 형태에 따라 응답의 status, message, response에 상세히 나타납니다.
 
 ### HEADERS
